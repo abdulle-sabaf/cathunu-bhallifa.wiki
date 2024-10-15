@@ -1,1 +1,1 @@
-Welcome to the cathunu-bhallifa wiki!
+欢迎来到悟数学维基！这里是展示悟数学项目背后想法和交流的地方。
